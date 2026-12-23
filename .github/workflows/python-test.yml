@@ -1,11 +1,7 @@
 
 name: Python Pytest Workflow
 
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
+on: [push]
 
 jobs:
   test:
@@ -26,4 +22,4 @@ jobs:
           pip install pytest
 
       - name: Run pytest
-        run: python -m pytest -v
+        run: pytest
